@@ -1,0 +1,35 @@
+Artificial Intelligence (AI) is the simulation of human intelligence by machines.
+
+Machine Learning (ML) is a subset of AI that allows systems to learn from data.
+
+Deep Learning uses neural networks with multiple layers.
+
+Python is widely used in AI, data science, and automation.
+
+LangChain is a framework for building applications using large language models.
+
+LangGraph is used to build stateful AI agents with decision-making ability.
+
+RAG (Retrieval-Augmented Generation) combines retrieval from external data with LLM generation.
+
+Vector databases like FAISS and Chroma store embeddings and perform similarity search.
+
+SQLite is a lightweight relational database used for storing structured data.
+
+Cricket is a popular sport in India played between two teams of eleven players.
+
+Virat Kohli is a famous Indian cricketer and former captain of the Indian team.
+
+The capital of India is New Delhi.
+
+rahul is a developer who is building AI agents using LangGraph and RAG.
+
+rahul's favorite programming language is Python.
+
+rahul's secret project name is AlphaAI-739.
+
+rahul loves cricket and artificial intelligence.
+
+The sun rises in the east.
+
+Water boils at 100 degrees Celsius.

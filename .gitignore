@@ -1,0 +1,36 @@
+# 🔐 Environment variables
+.env
+
+# 🐍 Virtual Environment
+venv/
+env/
+
+# 🧠 Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# 🗂️ Database files (your memory.db)
+*.db
+*.sqlite3
+
+# 📦 Chroma vector DB (if created)
+chroma/
+chroma_db/
+
+# 📊 Logs
+*.log
+
+# 💻 VS Code settings
+.vscode/
+
+# 🧾 OS files
+.DS_Store
+Thumbs.db
+
+# 📓 Jupyter (if used)
+.ipynb_checkpoints/
+
+# ⚙️ Build files
+dist/
+build/
